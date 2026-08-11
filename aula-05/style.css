@@ -76,6 +76,11 @@
     border-radius: 5px;
     display: flex;
     justify-content: center;
+    transition: background 1s;
+}
+.anuncios:hover, .anuncios:focus {
+    background-color: purple;
+    border: 1px double orange;
 }
 .imagem{
     width: auto;
