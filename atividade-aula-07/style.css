@@ -1,0 +1,27 @@
+@import url(styles/header.css);
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Syne+Mono&display=swap');
+
+:root{
+    --font-syne: "Syne Mono", monospace;
+    --font-orbitron: "Orbitron", sans-serif;
+    --font-monospace: monospace;
+    --color-black: black;
+    --color-matrix-green: #00ff41;
+    --color-tron-blue: #00eaff;
+}
+
+.corpo{
+    background-color: var(--color-black);
+    font-family: var(--font-monospace);
+}
+
+.corpo, .apresentacao, .gostos, .lista, .item1, .item2, .item3, .item4, .item5, .objetivo, .meu-objetivo{
+    color: var(--color-matrix-green);
+    border: 2px double var(--color-matrix-green);
+    border-radius: 5px;
+    width: 80%;
+    margin: auto;
+    padding: 1.8rem;
+    font-size: large;
+    list-style: none;
+}
