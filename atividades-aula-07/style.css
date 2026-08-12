@@ -1,0 +1,37 @@
+@import url(styles/header.css);
+
+:root{
+    --font-monospace: monospace;
+    --color-black: black;
+    --color-matrix-green: #00FF41;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:;
+}
+.corpo, .nome, .apresentacao, .gostos, .lista, .item1, .item2, .item3, .item4, .item5, .objetivo, .meu-objetivo, .rodape, .cabecalho, .cabecalho-titulo-nome, .cabecalho-links, .cabecalho-lista{
+    background-color: black;
+    color: 
+    border: 2px double #00FF41;
+    border-radius: 5px;
+    width: 80%;
+    margin: auto;
+    padding: 1.8rem;
+    font-size:large;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.nome{
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 36px;
+}
+.cabecalho, .cabecalho-links, .cabecalho-lista, .cabecalho-titulo-nome{
+    padding: 1rem;
+    justify-content: center;
+    display: flex;
+}
