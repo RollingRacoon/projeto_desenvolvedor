@@ -5,7 +5,7 @@
     --font-syne: "Syne Mono", monospace;
     --font-orbitron: "Orbitron", sans-serif;
     --font-monospace: monospace;
-    --color-black: black;
+    --color-black: rgb(0, 0, 0);
     --color-matrix-green: #00ff41;
     --color-tron-blue: #00eaff;
 }
@@ -13,6 +13,7 @@
 .corpo{
     background-color: var(--color-black);
     font-family: var(--font-monospace);
+    background-image: url(black-binary.gif);
 }
 
 .corpo, .apresentacao, .gostos, .lista, .item1, .item2, .item3, .item4, .item5, .objetivo, .meu-objetivo{
