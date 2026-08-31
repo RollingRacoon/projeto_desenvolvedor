@@ -1,0 +1,7 @@
+aluno = input("Insira o nome do aluno: ")
+nota = float(input("Insira a nota do aluno: "))
+
+if nota >= 6:
+    print("Aluno aprovado")
+else:
+    print("Aluno reprovado")
